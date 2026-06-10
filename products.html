@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <style>
+        @media print{
+            #navbar{
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav id="navbar">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./team.html">Team</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./services.html">Services</a>
+        <a href="./products.html"  aria-current='page'>Products</a>
+
+        </nav>
+        <h1>Filter your Products:</h1>
+        <form >
+            <label for="category">Select The Category:</label>
+            <select name="category" id="category">
+                <option value="Food">Food</option>
+                <option value="Gadgets">Gadgets</option>
+                <option value="Cosmetics">Cosmetics</option>
+                <option value="Dress">Dress</option>
+                <option value="Accessories">Accessories</option>
+            </select>
+        </form>
+        <br>
+        <br>
+        <label for="stock">In-stock Only</label>
+        <input type="checkbox" id="stock">
+        <br>
+        <br>
+        <table>
+            <thead>
+                <tr>
+                    
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Status</th>
+                    <th>Rating</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>Diary Milk</th>
+                    <td>Food</td>
+                    <td>100</td>
+                    <td>180</td>
+                    <td>in-stock</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <th>Kitkat</th>
+                    <td>Food</td>
+                    <td>80</td>
+                    <td>160</td>
+                    <td>in-stock</td>
+                    <td>4.3</td>
+                </tr>
+                
+                
+                 <tr>
+                    <th>Lipstick</th>
+                    <td>Cosmetics</td>
+                    <td>400</td>
+                    <td>0</td>
+                    <td>out-of-stock</td>
+                    <td>4.8</td>
+                </tr>
+                 <tr>
+                    <th>Sunscreen</th>
+                    <td>Cosmetics</td>
+                    <td>800</td>
+                    <td>10</td>
+                    <td>in-stock</td>
+                    <td>4.3</td>
+                </tr>
+                 <tr>
+                    <th>Oreo</th>
+                    <td>Food</td>
+                    <td>150</td>
+                    <td>0</td>
+                    <td>out-of-stock</td>
+                    <td>4.4</td>
+                </tr>
+                 <tr>
+                    <th>Sprite</th>
+                    <td>Food</td>
+                    <td>90</td>
+                    <td>140</td>
+                    <td>in-stock</td>
+                    <td>4.7</td>
+                </tr>
+                <tr>
+                    <th>Ear-rings</th>
+                    <td>Accessories</td>
+                    <td>90</td>
+                    <td>140</td>
+                    <td>in-stock</td>
+                    <td>4.7</td>
+                </tr>
+                 <tr>
+                    <th>Seven Up</th>
+                    <td>Food</td>
+                    <td>60</td>
+                    <td>160</td>
+                    <td>in-stock</td>
+                    <td>4.3</td>
+                </tr>
+                 <tr>
+                    <th>Lip Gloss</th>
+                    <td>Cosmetics</td>
+                    <td>400</td>
+                    <td>60</td>
+                    <td>in-stock</td>
+                    <td>5</td>
+                </tr>
+                 <tr>
+                    <th>Snickers</th>
+                    <td>Food</td>
+                    <td>100</td>
+                    <td>0</td>
+                    <td>out-of-stock</td>
+                    <td>4.5</td>
+                </tr>
+                 <tr>
+                    <th>Earphone</th>
+                    <td>Gadgets</td>
+                    <td>800</td>
+                    <td>190</td>
+                    <td>in-stock</td>
+                    <td>4.2</td>
+                </tr>
+                <tr>
+                    <th>Shirt</th>
+                    <td>Dress</td>
+                    <td>800</td>
+                    <td>190</td>
+                    <td>in-stock</td>
+                    <td>4.1</td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>
